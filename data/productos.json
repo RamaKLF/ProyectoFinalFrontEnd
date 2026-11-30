@@ -1,0 +1,56 @@
+[
+  {
+    "id": "gow-ultimate",
+    "titulo": "Gears of War: Ultimate Edition",
+    "descripcion": "El shooter en tercera persona que empezó todo, en su edición remasterizada.",
+    "precio": 24900,
+    "imagen": "img/gears-ultimate.jpeg",
+    "alt": "Portada de Gears of War: Ultimate Edition",
+    "posicionImagen": "top"
+  },
+  {
+    "id": "gow-2",
+    "titulo": "Gears of War 2",
+    "descripcion": "La guerra llega al subsuelo: una campaña más grande, intensa y cooperativa.",
+    "precio": 19900,
+    "imagen": "img/gears-2.jpeg",
+    "alt": "Portada de Gears of War 2",
+    "posicionImagen": "top"
+  },
+  {
+    "id": "gow-3",
+    "titulo": "Gears of War 3",
+    "descripcion": "El cierre de la trilogía original: campaña cooperativa para cuatro jugadores.",
+    "precio": 19900,
+    "imagen": "img/gears-3.jpeg",
+    "alt": "Portada de Gears of War 3",
+    "posicionImagen": "top"
+  },
+  {
+    "id": "gow-4",
+    "titulo": "Gears of War 4",
+    "descripcion": "Una nueva generación de soldados enfrenta una amenaza desconocida.",
+    "precio": 29900,
+    "imagen": "img/gears-4.jpeg",
+    "alt": "Portada de Gears of War 4",
+    "posicionImagen": "top"
+  },
+  {
+    "id": "gears-5",
+    "titulo": "Gears 5",
+    "descripcion": "La campaña más amplia de la saga, con modos cooperativos y competitivos.",
+    "precio": 34900,
+    "imagen": "img/gears-5.jpeg",
+    "alt": "Portada de Gears 5 con cuatro personajes",
+    "posicionImagen": "center"
+  },
+  {
+    "id": "gow-e-day",
+    "titulo": "Gears of War: E-Day",
+    "descripcion": "El regreso a los orígenes del conflicto, el día en que cayó Emergence.",
+    "precio": 49900,
+    "imagen": "img/gears-e-day.jpeg",
+    "alt": "Portada de Gears of War: E-Day",
+    "posicionImagen": "top"
+  }
+]

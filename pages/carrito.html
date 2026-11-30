@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Revisá los juegos de tu carrito en Delta Games y finalizá tu compra.">
+  <meta name="keywords" content="carrito, Gears of War, comprar juegos, Delta Games">
+  <meta name="author" content="Delta Games">
+  <title>Carrito | Delta Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">Delta Games</a>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="../index.html#inicio">Inicio</a></li>
+        <li><a href="../index.html#productos">Juegos</a></li>
+        <li><a href="../index.html#tienda">Tienda</a></li>
+        <li><a href="../index.html#resenas">Reseñas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="carrito.html" id="enlace-carrito" aria-current="page" aria-label="Carrito, 0 productos">Carrito <span class="contador" id="contador-carrito">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1 class="page-title">Tu carrito</h1>
+      <p class="estado" id="estado-carrito" role="status" aria-live="polite"></p>
+
+      <div class="cart-layout">
+        <div class="cart-list" id="lista-carrito"></div>
+
+        <aside class="cart-summary" aria-labelledby="resumen-titulo">
+          <h2 id="resumen-titulo">Resumen</h2>
+          <p class="summary-row"><span>Productos</span><strong id="cantidad-carrito">0</strong></p>
+          <p class="summary-row summary-total"><span>Total</span><strong id="total-carrito">$0</strong></p>
+          <button type="button" class="btn" id="btn-finalizar">Finalizar compra</button>
+          <button type="button" class="btn btn-ghost" id="btn-vaciar">Vaciar carrito</button>
+          <a class="btn btn-ghost" href="../index.html#productos">Seguir comprando</a>
+          <a class="summary-link" href="contacto.html">Consultar por mi pedido</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Delta Games. Gears of War es una marca de sus respectivos propietarios; este sitio es un proyecto educativo.</p>
+    <ul class="footer-links">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../index.html#productos">Juegos</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+    </ul>
+  </footer>
+
+  <script type="module" src="../js/carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactá a Delta Games para comprar juegos de Gears of War.">
+  <meta name="keywords" content="contacto, Gears of War, comprar juegos, Delta Games">
+  <meta name="author" content="Delta Games">
+  <title>Contacto | Delta Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">Delta Games</a>
+    <nav aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="../index.html#inicio">Inicio</a></li>
+        <li><a href="../index.html#productos">Juegos</a></li>
+        <li><a href="../index.html#tienda">Tienda</a></li>
+        <li><a href="../index.html#resenas">Reseñas</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        <li><a href="carrito.html" id="enlace-carrito" aria-label="Carrito, 0 productos">Carrito <span class="contador" id="contador-carrito">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section contact-page">
+      <h1 class="page-title">Hacé tu pedido</h1>
+
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h2>Contanos qué juego querés</h2>
+          <p>Indicá el título (o los títulos) y respondemos en menos de 24 horas con los medios de pago y la entrega del código.</p>
+          <ul class="info-list">
+            <li><strong>Horario:</strong> lunes a sábado, 10 a 20 h</li>
+            <li><strong>Entrega:</strong> código digital por correo</li>
+            <li><strong>Retiro:</strong> en el local, con turno previo</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="formulario-contacto" method="POST" novalidate>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required aria-describedby="nombre-error">
+          <span class="field-error" id="nombre-error" aria-live="polite"></span>
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" required aria-describedby="email-error">
+          <span class="field-error" id="email-error" aria-live="polite"></span>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="6" placeholder="Ej: Quiero comprar Gears 5 y Gears of War 4" required aria-describedby="mensaje-error"></textarea>
+          <span class="field-error" id="mensaje-error" aria-live="polite"></span>
+
+          <button type="submit" class="btn">Enviar pedido</button>
+          <p class="form-status" id="estado-formulario" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Delta Games. Gears of War es una marca de sus respectivos propietarios; este sitio es un proyecto educativo.</p>
+    <ul class="footer-links">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../index.html#productos">Juegos</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+    </ul>
+  </footer>
+
+  <script type="module" src="../js/contacto.js"></script>
+</body>
+</html>
